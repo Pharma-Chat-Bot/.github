@@ -17,7 +17,7 @@ Nesta subseção, explique **os motivos que levaram à criação da PR**, como p
 - Problemas de manutenibilidade
 - Demandas técnicas, de negócio ou operacionais
 
-Cada ponto deve deixar claro **por que o estado anterior não era suficiente**.
+Cada ponto deve deixar claro **por que o estado anterior não era suficiente**, ok?
 
 ### Qual problema ela resolve?
 
